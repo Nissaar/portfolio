@@ -1,0 +1,88 @@
+name: Security CI
+
+on:
+  push:
+    branches: ['main']
+  pull_request:
+    branches: ['main']
+  # New advisories and CodeQL query updates appear without any code change,
+  # so scan the main branch every Monday morning (Mauritius) as well.
+  schedule:
+    - cron: '0 1 * * 1'
+  workflow_dispatch:
+
+concurrency:
+  group: security-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  # 1. SCA: Software Composition Analysis
+  dependency-audit:
+    name: SCA (NPM Audit)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26'
+          cache: 'npm'
+      - run: npm ci
+      - name: Run Audit
+        run: npm audit --audit-level=high
+
+  # 2. Secrets Scanning
+  secrets-scan:
+    name: Secrets Scanning (Gitleaks)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Gitleaks Scan
+        uses: gitleaks/gitleaks-action@v3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  # 3. SAST: Static Application Security Testing (public repo: results go to code scanning)
+  codeql-scan:
+    name: SAST (CodeQL)
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+      security-events: write
+    steps:
+      - uses: actions/checkout@v7
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v4
+        with:
+          languages: javascript-typescript
+          queries: security-extended
+          build-mode: none
+      - name: Perform CodeQL Analysis
+        uses: github/codeql-action/analyze@v4
+
+  # 4. Container Scanning
+  container-scan:
+    name: Container Scanning (Trivy)
+    runs-on: ubuntu-latest
+    needs: [dependency-audit]
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build Docker image
+        run: docker build --build-arg REFRESH_DATA=false -t portfolio:${{ github.sha }} .
+      - name: Run Trivy scanner
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0, pinned to a commit so the tag can't be moved
+        with:
+          image-ref: 'portfolio:${{ github.sha }}'
+          format: 'table'
+          exit-code: '1'
+          ignore-unfixed: true
+          vuln-type: 'os,library'
+          severity: 'CRITICAL,HIGH'

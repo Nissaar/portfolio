@@ -1,0 +1,335 @@
+{
+  "name": "Muhammad Nissaar Mushir Gopee",
+  "tagline": "Cloud & DevOps Engineer | SRE",
+  "summary": "Cloud & DevOps engineer with 7+ years of experience designing, automating, and operating cloud-native and hybrid infrastructure across Azure, AWS, and GCP. Specializes in Kubernetes, Terraform-driven IaC, CI/CD pipelines, and SRE practices, with a track record of leading cloud migrations, reducing toil, and improving release reliability.",
+  "contact": {
+    "email": "nisgopee@proton.me",
+    "location": "Mauritius",
+    "homepage": {
+      "label": "blog.nissaar.com",
+      "url": "https://blog.nissaar.com"
+    },
+    "linkedin": {
+      "label": "muhammad-nissaar-mushir-gopee",
+      "url": "https://linkedin.com/in/muhammad-nissaar-mushir-gopee"
+    },
+    "github": {
+      "label": "Nissaar",
+      "url": "https://github.com/Nissaar"
+    },
+    "credly": {
+      "label": "Credly",
+      "url": "https://www.credly.com/users/muhammad-nissaar-mushir-gopee.cb59e2f6"
+    }
+  },
+  "experience": [
+    {
+      "title": "Cloud & DevOps Engineer",
+      "company": "AQR8",
+      "dates": "11/2025 -- Ongoing",
+      "items": [
+        "Lead technical assessments and cloud audits, and deliver modernization and migration roadmaps for enterprise platforms",
+        "Design, deploy, and operate cloud-native and hybrid infrastructure using Terraform and Ansible, with strong automation and reliability focus",
+        "Build and operate container platforms on Kubernetes (including Azure Kubernetes Service) and Docker, with GitOps-driven delivery patterns",
+        "Define and implement CI/CD pipelines with Azure DevOps, GitHub Actions, and GitLab CI/CD to improve release quality and deployment frequency",
+        "Own SRE operations: incident response, post-mortems, toil reduction, runbook automation, and continuous service improvement",
+        "Deploy and administer observability platforms (Dynatrace, CloudWatch, Grafana), build dashboards and alerts, and drive performance tuning",
+        "Apply DevSecOps controls across pipelines and cloud environments, including vulnerability reduction and policy-based governance",
+        "Delivered a major Azure transformation from a legacy VM stack (Apache, PHP-FPM) to PaaS services: App Service with Docker containers, Azure Container Registry, and MySQL Flexible Server, automated with Terraform and Azure DevOps pipelines"
+      ]
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "SQLI UK & ME",
+      "dates": "02/2023 -- 09/2025",
+      "items": [
+        "Designed and maintained cloud infrastructure across AWS, Azure, and GCP for multiple client environments, balancing reliability, performance, and cost",
+        "Built and improved CI/CD workflows (GitLab CI/CD, GitHub Actions, Jenkins) to standardize releases and reduce manual deployment effort",
+        "Automated provisioning and operations using Infrastructure as Code and scripting (Terraform, Ansible, Bash, Python)",
+        "Supported containerized platforms and workloads (Docker, Kubernetes), including troubleshooting, scaling, and day-2 operations",
+        "Managed and supported platform.sh environments as part of delivery and production operations",
+        "Led incident response, root-cause analysis, and preventive remediation actions to improve service stability"
+      ]
+    },
+    {
+      "title": "Linux System Engineer",
+      "company": "OceanDBA",
+      "dates": "07/2022 -- 01/2023",
+      "items": [
+        "Deployed and maintained Linux servers with HA DB setups and automated backups (MinIO, Bash)",
+        "Automated on-prem networking (Proxmox): VPNs, firewalls, load balancers (HAProxy, ProxySQL)",
+        "Handled incidents, changes, and database ops (setup, replication, troubleshooting)",
+        "Collaborated on monitoring automation and documented processes (EN/FR) in KBs and runbooks"
+      ]
+    },
+    {
+      "title": "Linux System Administrator",
+      "company": "Linkbynet",
+      "dates": "12/2019 -- 05/2022",
+      "items": [
+        "Resolved critical incidents and implemented resilient infrastructure solutions across hybrid cloud setups",
+        "Managed and automated network configs: VPNs, SSL certs, HA/load balancers (HAProxy, Azure/GCP/AWS), diagnostics",
+        "Collaborated on presales activities and technical solution design with stakeholders",
+        "Authored bilingual (EN/FR) documentation, runbooks, and contributed to internal knowledge base",
+        "Delivered 24/7 support and mentored junior staff in incident response and system operations"
+      ]
+    }
+  ],
+  "openSource": [
+    {
+      "name": "Gogs (self-hosted Git service)",
+      "url": "https://github.com/gogs/gogs",
+      "links": [
+        {
+          "label": "PR #8423 (open)",
+          "url": "https://github.com/gogs/gogs/pull/8423"
+        }
+      ],
+      "items": [
+        "Improved the repository migration page: the repository name is now pre-filled from the clone address (HTTP(S), SSH, trailing slashes, query strings) and never overwrites a name typed by hand"
+      ]
+    },
+    {
+      "name": "meteomoris (Mauritius weather library, 75k+ downloads)",
+      "url": "https://github.com/Abdur-rahmaanJ/meteomoris",
+      "links": [
+        {
+          "label": "PR #51 (merged)",
+          "url": "https://github.com/Abdur-rahmaanJ/meteomoris/pull/51"
+        },
+        {
+          "label": "PR #52 (merged)",
+          "url": "https://github.com/Abdur-rahmaanJ/meteomoris/pull/52"
+        }
+      ],
+      "items": [
+        "Added moonrise/moonset support for Mauritius and Rodrigues: HTML table parsing of the Meteorological Services data, daily caching, library API and CLI commands",
+        "Documented the new commands in the README"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "JewelMS",
+      "items": [
+        "Built a jewellery shop management system covering stock, point of sale, receipts, orders, customers, reports and audit logs, with role-based permissions",
+        "Added customer ID-card scanning (OCR and AI-assisted extraction) and barcode scanning, delivered as an installable PWA",
+        "Stack: React 19, TypeScript, Express, PostgreSQL (Drizzle ORM), Docker; covered by Playwright API, E2E and unit tests"
+      ]
+    },
+    {
+      "name": "Google Photos Cleaner (Android)",
+      "url": "https://github.com/Nissaar/google-photos-cleaner",
+      "items": [
+        "Built a Kotlin Android app to review a Google Photos library month by month with swipe-to-keep/delete, deleting to the Google Photos trash, with no backend or analytics",
+        "Worked around the 2025 removal of the Photos API scopes by running calls from inside an embedded WebView session, so no Google credential is ever stored",
+        "Secured the app with an encrypted SQLCipher database (key in Android Keystore), biometric lock, FLAG_SECURE and a restricted network config"
+      ]
+    },
+    {
+      "name": "Qasida App",
+      "items": [
+        "Built a Django platform that collects naat and qasida poetry from multiple websites, with Celery/Redis crawlers, deduplication, OCR of scanned pages and Urdu/Persian/Arabic transliteration",
+        "Added offline machine translation (Argos Translate) and full-text search; deployed with Docker, PostgreSQL, Gunicorn and Nginx"
+      ]
+    },
+    {
+      "name": "Fishing Tracker Pro",
+      "url": "https://www.nulapess.app/",
+      "items": [
+        "Built and maintain a fishing companion platform for Mauritius anglers with real-time tide, weather, and moon-phase context",
+        "Implemented catch logging and analytics to track species, conditions, and patterns across fishing trips",
+        "Integrated solunar-based prediction features to help users identify optimal fishing windows",
+        "Stack: React, Node.js/Express, Docker, deployed behind Traefik and Cloudflare"
+      ]
+    },
+    {
+      "name": "Zakat Calculator",
+      "url": "https://www.zakaat.info/",
+      "items": [
+        "Developed a practical Zakat calculator for gold, silver, and cash with benchmark-aware Nisaab checks",
+        "Implemented clear calculation guidance (purity conversion, thresholds, combined assets, and 2.5% rate)",
+        "Designed the tool for transparent, user-friendly estimation with advisory context for local validation"
+      ]
+    }
+  ],
+  "technicalSkills": [
+    {
+      "category": "Cloud Platforms",
+      "items": "AWS, Azure, GCP, Aliyun, Oracle Cloud, Linode, platform.sh, Azure App Service"
+    },
+    {
+      "category": "Containers & Orchestration",
+      "items": "Docker, Docker Compose, Kubernetes, AKS, Helm, OpenShift"
+    },
+    {
+      "category": "IaC, Automation & Scripting",
+      "items": "Terraform, Ansible, Packer, Bash, Python, Git"
+    },
+    {
+      "category": "CI/CD & GitOps",
+      "items": "Azure DevOps Pipelines, GitHub Actions, GitLab CI/CD, Jenkins, GitOps workflows"
+    },
+    {
+      "category": "SRE & Observability",
+      "items": "Dynatrace, Prometheus, Grafana, CloudWatch, New Relic, Datadog, ELK, Loki, Zabbix, Site24x7, Pingdom, Icinga (Nagios based), SLI/SLO, Alerting, Post-mortems, Toil reduction"
+    },
+    {
+      "category": "Operating Systems & Hardening",
+      "items": "Red Hat, CentOS, Debian, Ubuntu, Oracle Linux, SELinux, AppArmor, Firewall, iptables"
+    },
+    {
+      "category": "Networking & Load Balancing",
+      "items": "IP configuration, Routing, SSL/TLS, VPN, Subnets, VPC, ACL, WAF, Azure Load Balancer, AWS Load Balancer (ALB, ELB), HAProxy, ProxySQL"
+    },
+    {
+      "category": "Web & Application Stack",
+      "items": "Apache, Nginx, Varnish, Tomcat, PHP-FPM, HTML, CSS, JavaScript, PHP"
+    },
+    {
+      "category": "Databases & Storage",
+      "items": "MySQL, MariaDB, PostgreSQL, Amazon S3, MinIO"
+    },
+    {
+      "category": "Virtualization & Configuration Management",
+      "items": "VMware, Proxmox, Chef administration, Salt"
+    },
+    {
+      "category": "CMS, File Transfer & Messaging",
+      "items": "WordPress, Drupal, Jahia, EzPublish, Magento, FTP, ProFTPD, SFTP, rsync, Postfix"
+    },
+    {
+      "category": "CDN & Caching",
+      "items": "Cloudflare, Fastly, CloudFront"
+    },
+    {
+      "category": "Search",
+      "items": "Elasticsearch (Administration)"
+    }
+  ],
+  "keySkills": [
+    "Technical leadership and ownership",
+    "Incident management and problem solving",
+    "Cross-functional collaboration",
+    "Continuous improvement mindset",
+    "Autonomous and structured execution",
+    "Customer and service orientation"
+  ],
+  "certifications": [
+    {
+      "provider": "AWS",
+      "items": [
+        {
+          "title": "AWS Certified Solutions Architect - Associate",
+          "issueInfo": "Issued: October 2026",
+          "dates": "October 2026 - October 2029",
+          "linkLabel": "Link to certificate",
+          "linkUrl": "https://www.credly.com/badges/d332791d-a3f8-40f5-854a-609d07d11fb8/public_url"
+        }
+      ]
+    },
+    {
+      "provider": "Azure",
+      "items": [
+        {
+          "title": "Azure Administrator Associate",
+          "issueInfo": "Issued: June 2026",
+          "dates": "June 2026 - June 2027",
+          "linkLabel": "Link to certificate",
+          "linkUrl": "https://learn.microsoft.com/api/credentials/share/en-us/NissaarGopee-2966/E59338F92646486E?sharingId=F6B9A3B0B57C2FFE"
+        },
+        {
+          "title": "Azure Solutions Architect Expert",
+          "issueInfo": "Issued: June 2026",
+          "dates": "June 2026 - June 2027",
+          "linkLabel": "Link to certificate",
+          "linkUrl": "https://learn.microsoft.com/api/credentials/share/en-us/NissaarGopee-2966/79BE664389B9DF06?sharingId=F6B9A3B0B57C2FFE"
+        }
+      ]
+    },
+    {
+      "provider": "Dynatrace",
+      "items": [
+        {
+          "title": "Dynatrace Essentials",
+          "issueInfo": "Issued: July 2026",
+          "dates": "July 2026 - July 2028",
+          "linkLabel": "Link to certificate",
+          "linkUrl": "https://www.credly.com/badges/4d89f695-0a30-4631-9f6b-3929712714a3/public_url"
+        }
+      ]
+    },
+    {
+      "provider": "GCP",
+      "items": [
+        {
+          "title": "GCP Cloud Digital Leader",
+          "issueInfo": "Issued: December 2024",
+          "dates": "December 2024 - December 2027",
+          "linkLabel": "Link to certificate",
+          "linkUrl": "https://www.credly.com/badges/2de7414f-2030-4dde-8001-5466ae6ca521/public_url"
+        },
+        {
+          "title": "GCP Professional Cloud Architect",
+          "issueInfo": "Issued: December 2024",
+          "dates": "December 2024 - December 2027",
+          "linkLabel": "Link to certificate",
+          "linkUrl": "https://www.credly.com/badges/4d8f9a96-b840-416d-931d-3f9f62cb0d41/public_url"
+        }
+      ]
+    },
+    {
+      "provider": "Scaleway",
+      "items": [
+        {
+          "title": "Scaleway Associate: Kubernetes",
+          "issueInfo": "Issued: February 2026",
+          "dates": "February 2026 - February 2028",
+          "linkLabel": "Link to certificate",
+          "linkUrl": "https://scaleway.360learning.com/redirect/api/certification/6549515548901940"
+        },
+        {
+          "title": "Scaleway Professional: Solution Architect",
+          "issueInfo": "Issued: April 2026",
+          "dates": "April 2026 - April 2028",
+          "linkLabel": "Link to certificate",
+          "linkUrl": "https://scaleway.360learning.com/redirect/api/certification/7180440573054996"
+        },
+        {
+          "title": "Scaleway Associate: Network",
+          "issueInfo": "Issued: September 2026",
+          "dates": "September 2026 - September 2028",
+          "linkLabel": "Link to certificate",
+          "linkUrl": "https://scaleway.360learning.com/redirect/api/certification/7066235472905378"
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "BCS Level 6 Professional Graduate Diploma in IT (+ Level 5 - Diploma, Level 4 - Certificate)",
+      "institution": "British Computer Society",
+      "dates": "03/2019 -- 09/2023",
+      "modules": [
+        "Management Information Systems",
+        "Web engineering",
+        "Network Information Systems",
+        "Software Engineering 2",
+        "Professional Issues in IS Practice",
+        "Systems Analysis and Design",
+        "IT Project Management",
+        "Principles of Internet Technologies",
+        "Computer Network Technology",
+        "Information Systems",
+        "Software development"
+      ]
+    }
+  ],
+  "hobbies": [
+    "Anime & Movies",
+    "Martial Arts",
+    "Blogging",
+    "Learning new skills",
+    "Problem Solving Games"
+  ]
+}

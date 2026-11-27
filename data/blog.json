@@ -1,0 +1,71 @@
+{
+  "source": "https://blog.mgopee.page/rss/",
+  "posts": [
+    {
+      "title": "Telling Search Engines What Exists, One Page at a Time",
+      "url": "https://blog.mgopee.page/sitemaps-one-page-at-a-time/",
+      "date": "2026-11-27T12:00:00.000Z",
+      "summary": "core/sitemaps.py is five small Sitemap classes and one hard rule: nothing the review gate would 404 gets advertised, because a crawler sent to collect 404s learns to trust the sitemap less.",
+      "tags": [
+        "django",
+        "seo",
+        "sitemaps"
+      ]
+    },
+    {
+      "title": "I made my free-tier setup public, and most of the work was removing me from it",
+      "url": "https://blog.mgopee.page/free-tier-setup-public-removing-me/",
+      "date": "2026-11-27T05:00:00.000Z",
+      "summary": "Four private repos that run my Oracle, Google and Cloudflare free tiers became four public ones with one commit each. The code barely changed. Finding everything that was mine took a week.",
+      "tags": [
+        "open-source",
+        "oracle-cloud",
+        "opentofu"
+      ]
+    },
+    {
+      "title": "Letting Readers Correct Any Part of a Record, Not Just the Verses",
+      "url": "https://blog.mgopee.page/letting-readers-correct-any-field/",
+      "date": "2026-11-26T12:00:00.000Z",
+      "summary": "The correction form only accepted lyrics and tags, on a library where much of the text was read off a scan by machine. Widening it meant storing only what actually differs, not a full copy of the record.",
+      "tags": [
+        "django",
+        "moderation",
+        "ux"
+      ]
+    },
+    {
+      "title": "What Kyverno's Autogen Did to a Job Template — and the Annotation That Stopped It",
+      "url": "https://blog.mgopee.page/autogen-immutable-jobs/",
+      "date": "2026-11-26T08:00:00.000Z",
+      "summary": "Kyverno helpfully generates rule variants for controllers — and its autogen rewrote an immutable Job template, wedging the GitLab HelmRelease with 'spec.template: field is immutable'. The fix is one annotation on…",
+      "tags": [
+        "kubernetes",
+        "kyverno",
+        "gitops"
+      ]
+    },
+    {
+      "title": "Offering One Tag Axis at a Time Instead of Sixty-Five Options at Once",
+      "url": "https://blog.mgopee.page/faceted-tags-one-axis-at-a-time/",
+      "date": "2026-11-25T12:00:00.000Z",
+      "summary": "The tag vocabulary mixed form, language, maqam, and metre in one flat list of 65. Splitting it into per-axis controls meant a form class that reads categories off the Tag model, and a save path careful not to…",
+      "tags": [
+        "django",
+        "admin",
+        "ux"
+      ]
+    },
+    {
+      "title": "Trivy Operator Does Not See Drift",
+      "url": "https://blog.mgopee.page/trivy-operator-does-not-see-drift/",
+      "date": "2026-11-25T08:00:00.000Z",
+      "summary": "Install a package into a running container and poll its VulnerabilityReport for four minutes. resourceVersion, updateTimestamp, and every severity count stay frozen — the report describes the image at scan time, not…",
+      "tags": [
+        "trivy-operator",
+        "container-scanning",
+        "kubernetes"
+      ]
+    }
+  ]
+}

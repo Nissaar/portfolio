@@ -1,0 +1,83 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": [
+    "Renovate opens update PRs for review; nothing is merged automatically. See also .github/workflows/pr-report.yml."
+  ],
+  "extends": [
+    "config:recommended"
+  ],
+  "timezone": "Indian/Mauritius",
+  "schedule": [
+    "before 7am on monday"
+  ],
+  "assignees": [
+    "Nissaar"
+  ],
+  "labels": [
+    "dependencies"
+  ],
+  "semanticCommits": "enabled",
+  "semanticCommitType": "chore",
+  "semanticCommitScope": "deps",
+  "prConcurrentLimit": 5,
+  "automerge": false,
+  "dependencyDashboard": true,
+  "packageRules": [
+    {
+      "description": "One PR for all npm minor and patch updates; majors stay separate",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "groupName": "npm minor and patch updates"
+    },
+    {
+      "description": "One PR for all docker minor and patch updates; majors stay separate",
+      "matchManagers": [
+        "dockerfile"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "groupName": "docker minor and patch updates"
+    },
+    {
+      "description": "One PR for all docker compose minor and patch updates; majors stay separate",
+      "matchManagers": [
+        "docker-compose"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "groupName": "docker compose minor and patch updates"
+    },
+    {
+      "description": "One PR for all github actions minor and patch updates; majors stay separate",
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch",
+        "digest",
+        "pin",
+        "pinDigest"
+      ],
+      "groupName": "github actions minor and patch updates"
+    },
+    {
+      "description": "Label majors so they stand out; read the release notes before merging",
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "addLabels": [
+        "major"
+      ]
+    }
+  ]
+}

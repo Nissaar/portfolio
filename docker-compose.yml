@@ -1,0 +1,30 @@
+# Production compose for the Germany server (docker-compose v1.29 and docker compose v2).
+# Traefik on the external network "frontend" routes www.mgopee.me and mgopee.me here;
+# nginx in the container sends the bare domain to www. Nothing is stored: no volumes.
+services:
+  web:
+    image: ${APP_IMAGE:-ghcr.io/nissaar/portfolio:latest}
+    container_name: portfolio
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 64m
+    networks:
+      - frontend
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=frontend"
+      - "traefik.http.routers.portfolio.rule=Host(`www.mgopee.me`) || Host(`mgopee.me`)"
+      - "traefik.http.routers.portfolio.entrypoints=websecure"
+      - "traefik.http.routers.portfolio.tls=true"
+      - "traefik.http.routers.portfolio.middlewares=default-security-headers@file,remove_identity@file"
+      - "traefik.http.services.portfolio.loadbalancer.server.port=8080"
+
+networks:
+  frontend:
+    external: true
