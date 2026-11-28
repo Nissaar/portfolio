@@ -2,6 +2,17 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "Debugging a Cryptic Third-Party Embed Error",
+      "url": "https://blog.mgopee.page/debugging-a-cryptic-youtube-embed-error/",
+      "date": "2026-11-28T12:00:00.000Z",
+      "summary": "Every recorded qasida's YouTube embed failed with error 153. Two rounds of fixes at the player level didn't touch it, because the actual cause was a Django security default silently starving the Referer header.",
+      "tags": [
+        "django",
+        "debugging",
+        "security-headers"
+      ]
+    },
+    {
       "title": "Telling Search Engines What Exists, One Page at a Time",
       "url": "https://blog.mgopee.page/sitemaps-one-page-at-a-time/",
       "date": "2026-11-27T12:00:00.000Z",
@@ -54,17 +65,6 @@
         "django",
         "admin",
         "ux"
-      ]
-    },
-    {
-      "title": "Trivy Operator Does Not See Drift",
-      "url": "https://blog.mgopee.page/trivy-operator-does-not-see-drift/",
-      "date": "2026-11-25T08:00:00.000Z",
-      "summary": "Install a package into a running container and poll its VulnerabilityReport for four minutes. resourceVersion, updateTimestamp, and every severity count stay frozen — the report describes the image at scan time, not…",
-      "tags": [
-        "trivy-operator",
-        "container-scanning",
-        "kubernetes"
       ]
     }
   ]
