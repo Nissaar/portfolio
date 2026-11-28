@@ -12,7 +12,9 @@ interactivity; the page must stay complete without JavaScript.
    `data/resume.json` here is a fetched snapshot (`npm run fetch-data`).
 2. Never render `contact.phone` or `contact.address` (unit test `render.test.ts` enforces it).
 3. CSP is strict (`nginx/security-headers.conf`): no inline `<script>` (except JSON data blocks),
-   no `style="..."` attributes, no event-handler attributes, no third-party hosts. Fonts are
+   no `style="..."` attributes, no event-handler attributes, no third-party hosts (only
+   Cloudflare Web Analytics, which the edge injects). Security headers are all set in nginx;
+   the Traefik router uses only `remove_identity@file`. Fonts are
    bundled from @fontsource. Set styles from JS through CSSOM (`el.style.x = ...`) only.
 4. All data text goes through `esc()`, all links through `safeUrl()` / `ext()` at build time;
    in the browser use `textContent` and DOM nodes, never `innerHTML`.
