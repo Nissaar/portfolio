@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Keeps the server's portfolio on the newest commit and image. Run by root's cron on the
-# server, from the clone in /home/docker2/portfolio:
+# Keeps the server's portfolio on the newest commit and image. Run as root from the clone in
+# /home/docker2/portfolio by /etc/cron.d/portfolio-auto-update:
 #
-#   */10 * * * * /home/docker2/portfolio/scripts/auto-update.sh >> /var/log/portfolio-auto-update.log 2>&1
+#   */10 * * * * root /home/docker2/portfolio/scripts/auto-update.sh >> /var/log/portfolio-auto-update.log 2>&1
 #
 # 1. fast-forwards the clone to origin/main (compose changes),
 # 2. pulls the :latest image,

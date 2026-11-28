@@ -68,13 +68,14 @@ new blog post ──────┴─> detected by ───────┘    
 push to main ───────────────────────────────────────────────────────────────┘
 ```
 
-On the server, root's cron runs [`scripts/auto-update.sh`](scripts/auto-update.sh) every 10 minutes in
+On the server, `/etc/cron.d/portfolio-auto-update` runs (as root) [`scripts/auto-update.sh`](scripts/auto-update.sh) every 10 minutes in
 the clone `/home/docker2/portfolio`: it fast-forwards the clone, pulls `:latest`, and recreates the
 container only when the image or the compose file changed. If the new container is not healthy it
 goes back to the previous image and does not retry that image. Log: `/var/log/portfolio-auto-update.log`.
 
 ```
-*/10 * * * * /home/docker2/portfolio/scripts/auto-update.sh >> /var/log/portfolio-auto-update.log 2>&1
+# /etc/cron.d/portfolio-auto-update
+*/10 * * * * root /home/docker2/portfolio/scripts/auto-update.sh >> /var/log/portfolio-auto-update.log 2>&1
 ```
 
 The blog list on the page is also refreshed in the visitor's browser through `/feed.xml` (nginx
