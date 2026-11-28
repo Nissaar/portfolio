@@ -8,7 +8,10 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { parseFeed } from '../src/lib/rss.ts';
 
 const RESUME_URL = process.env.RESUME_URL ?? 'https://raw.githubusercontent.com/Nissaar/Resume/master/resume.json';
-const FEED_URL = process.env.FEED_URL ?? 'https://blog.mgopee.page/rss/';
+const FEED_URL = 'https://blog.mgopee.page/rss/';
+// Tried in order. Cloudflare challenges GitHub's runners on the blog's zone (HTTP 403), so CI
+// falls back to the same feed through this site's own nginx proxy, which runs on the server.
+const FEED_SOURCES = (process.env.FEED_URLS ?? `${FEED_URL} https://www.mgopee.me/feed.xml`).split(/\s+/).filter(Boolean);
 const strict = process.argv.includes('--strict');
 let failed = false;
 
@@ -49,8 +52,18 @@ await step('data/resume.json', async () => {
 });
 
 await step('data/blog.json', async () => {
-  const posts = parseFeed(await get(FEED_URL), 6);
-  if (!posts.length) throw new Error('feed has no readable posts');
+  let posts = [];
+  const errors = [];
+  for (const url of FEED_SOURCES) {
+    try {
+      posts = parseFeed(await get(url), 6);
+      if (posts.length) break;
+      errors.push(`${url}: no readable posts`);
+    } catch (err) {
+      errors.push(err.message);
+    }
+  }
+  if (!posts.length) throw new Error(errors.join('; '));
   await writeFile('data/blog.json', `${JSON.stringify({ source: FEED_URL, posts }, null, 2)}\n`);
   console.log(`data/blog.json: ${posts.length} posts, newest "${posts[0].title}"`);
 });
