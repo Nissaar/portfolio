@@ -37,7 +37,7 @@ node scripts/make-images.mjs      # regenerate public/og.png + apple-touch-icon.
 
 | What | Where |
 | --- | --- |
-| Jobs, certifications, skills, education, hobbies, summary | `resume.json` in the Resume repo, then rebuild the image (see below) |
+| Jobs, certifications, skills, education, hobbies, summary | `resume.json` in the Resume repo: the site follows on its own within about 45 minutes |
 | Projects, live apps, homelab, links, "now" list, hero text | `src/content/site.ts` |
 | Layout and copy of a section | `src/render/page.ts` |
 | Look | `src/styles/main.css` (theme tokens at the top) |
@@ -51,7 +51,8 @@ Phone number and street address in `resume.json` are never rendered (a unit test
 | --- | --- | --- |
 | Tests | PRs, pushes to main | typecheck, unit, build, Playwright (desktop + mobile), container smoke test (read-only run, headers, redirect, 404) |
 | Security CI | PRs, pushes, Mondays | npm audit, Gitleaks, CodeQL, Trivy |
-| Build & publish image | pushes to main, daily 02:30 UTC, `repository_dispatch: resume-updated`, manual | fresh resume/blog data, `:latest` + `:sha-<short>` for amd64 and arm64 |
+| Refresh data | every 30 min, manual | fetches resume.json and the blog feed; when either changed, commits `data/` to main and starts the image build |
+| Build & publish image | pushes to main, Refresh data, manual | typecheck + unit + build first, then fresh data and `:latest` + `:sha-<short>` for amd64 and arm64 |
 | PR report | after Tests / Security CI on a PR | one sticky comment with every check result |
 | Mirror to GitLab | every push | needs `GITLAB_TOKEN` secret + `GITLAB_PROJECT` variable, skipped otherwise |
 
@@ -59,17 +60,35 @@ Renovate opens dependency PRs; nothing merges automatically.
 
 ## Deploy
 
-The image is public, so the server needs no registry login.
+**Automatic.** Nothing to do after a change:
+
+```
+resume.json edited ─┐                      ┌─> Refresh data (every 30 min) ─┐
+new blog post ──────┴─> detected by ───────┘                                ├─> Build & publish image ─> server pulls it (every 10 min)
+push to main ───────────────────────────────────────────────────────────────┘
+```
+
+On the server, root's cron runs [`scripts/auto-update.sh`](scripts/auto-update.sh) every 10 minutes in
+the clone `/home/docker2/portfolio`: it fast-forwards the clone, pulls `:latest`, and recreates the
+container only when the image or the compose file changed. If the new container is not healthy it
+goes back to the previous image and does not retry that image. Log: `/var/log/portfolio-auto-update.log`.
+
+```
+*/10 * * * * /home/docker2/portfolio/scripts/auto-update.sh >> /var/log/portfolio-auto-update.log 2>&1
+```
+
+The blog list on the page is also refreshed in the visitor's browser through `/feed.xml` (nginx
+proxy, 15 min cache), so new posts appear even before the next build.
+
+**By hand**, if ever needed (the image is public, no registry login):
 
 ```bash
 SSH_PORT=<port> SSH_KEY=<key-file> REMOTE_SUDO=sudo scripts/deploy.sh <user>@<server>
+# or on the server: cd /home/docker2/portfolio && sudo scripts/auto-update.sh
 ```
 
-It copies `docker-compose.yml` to `/home/docker2/portfolio`, pulls `:latest`, restarts the
-container, waits for the health check and calls `https://www.mgopee.me/healthz`. Wait for the
-green **Build & publish image** run before deploying. Nothing is stored on the server, so a
-redeploy or a rollback (`APP_IMAGE=ghcr.io/nissaar/portfolio:sha-<short>` in the compose
-environment) is always safe.
+Nothing is stored on the server, so a redeploy or a rollback
+(`APP_IMAGE=ghcr.io/nissaar/portfolio:sha-<short>` in the compose environment) is always safe.
 
 DNS (Cloudflare zone `mgopee.me`): `A mgopee.me` to the server, `CNAME www` to `mgopee.me`,
 both proxied. SSL/TLS mode **Full** (Traefik serves its default certificate to Cloudflare).

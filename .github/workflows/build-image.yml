@@ -1,19 +1,17 @@
 name: Build & publish image
 
-# Publishes ghcr.io/nissaar/portfolio (public, like this repository). The Germany server
-# pulls :latest with scripts/deploy.sh.
+# Publishes ghcr.io/nissaar/portfolio (public, like this repository). The Germany server's
+# auto-update job (scripts/auto-update.sh, every 10 min) deploys a new :latest by itself.
 #
-# Every build refreshes data/resume.json (Nissaar/Resume) and data/blog.json (the blog feed),
-# so a scheduled run picks up resume changes without a commit here. Trigger it from the
-# Resume repo with a repository_dispatch event of type "resume-updated" to rebuild at once.
+# Started by pushes to main and by "Refresh data" (workflow_dispatch) when resume.json or the
+# blog feed changed. The image build refreshes the data again, so it is never older than the commit.
+# The verify job runs first: a commit that fails typecheck, unit tests or build never becomes an image.
 
 on:
   push:
     branches: [main]
     paths-ignore:
       - '**/*.md'
-  schedule:
-    - cron: '30 2 * * *' # daily, 06:30 in Mauritius
   repository_dispatch:
     types: [resume-updated]
   workflow_dispatch:
@@ -27,7 +25,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  verify:
+    name: Typecheck, unit tests, build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26'
+          cache: 'npm'
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run test:unit
+      - run: npm run build
+
   build:
+    needs: verify
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -78,5 +94,5 @@ jobs:
             echo
             echo "Tags: \`latest\`, \`sha-${{ steps.vars.outputs.short }}\` (trigger: ${{ github.event_name }})"
             echo
-            echo "Deploy: \`scripts/deploy.sh <user>@<server>\` (see README)."
+            echo "The server deploys it within ~10 minutes (scripts/auto-update.sh)."
           } >> "$GITHUB_STEP_SUMMARY"

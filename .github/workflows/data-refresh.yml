@@ -1,0 +1,48 @@
+name: Refresh data
+
+# Every 30 minutes: fetch resume.json (Nissaar/Resume) and the blog feed. When either changed,
+# commit the new snapshot to main and start "Build & publish image"; the server's auto-update
+# job then deploys the new image within about 10 minutes. No secrets needed: both sources are
+# public. (A push made with GITHUB_TOKEN does not start workflows, a workflow_dispatch does.)
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: data-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26'
+      - name: Fetch resume.json and the blog feed
+        run: node scripts/fetch-data.mjs
+      - name: Commit and rebuild when something changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/; then
+            echo "No change in resume or blog data."
+            exit 0
+          fi
+          git diff --stat -- data/
+          changed="$(git diff --name-only -- data/ | xargs -n1 basename | sed 's/\.json$//' | paste -sd+ -)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git commit -m "data: refresh ${changed}"
+          git push origin HEAD:main
+          gh workflow run build-image.yml --ref main
+          echo "### Data changed (${changed}): committed and started Build & publish image" >> "$GITHUB_STEP_SUMMARY"

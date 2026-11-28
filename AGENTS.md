@@ -29,5 +29,8 @@ Container `portfolio` (image ghcr.io/nissaar/portfolio:latest, public) on the Ge
 `www.mgopee.me` and `mgopee.me` (nginx 301s the apex to www). Read-only rootfs, tmpfs /tmp,
 all capabilities dropped, 64 MB memory limit. Health: `/healthz`. nginx proxies `/feed.xml` to
 the blog's RSS (resolver 127.0.0.11, cache in /tmp, 15 min).
-Deploy: `scripts/deploy.sh` (see README). Monitoring (Uptime Kuma monitor, Alloy probe, Dashy
+Deploy is automatic: workflow "Refresh data" (every 30 min) commits changed resume/blog data and
+starts "Build & publish image" (verify job first); root cron on the server runs `scripts/auto-update.sh`
+every 10 min (ff the clone, pull, recreate only on change, health check, rollback to `:previous`).
+By hand: `scripts/deploy.sh` (see README). Monitoring (Uptime Kuma monitor, Alloy probe, Dashy
 tile) lives in the self-hosted repo, not here.
