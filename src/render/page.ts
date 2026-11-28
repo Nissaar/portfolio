@@ -74,7 +74,7 @@ export function mergedProjects(resume: Resume): (Project & { bullets: string[] }
   const list = PROJECTS.map((p) => {
     const source = p.resumeName ? byName.get(p.resumeName) : undefined;
     if (source) used.add(source.name);
-    return { ...p, bullets: source?.items ?? [] };
+    return { ...p, bullets: p.hideDetails ? [] : (source?.items ?? []) };
   });
   for (const p of resume.projects) {
     if (used.has(p.name)) continue;
@@ -240,7 +240,15 @@ function projectCard(p: Project & { bullets: string[] }): string {
   if (p.url) links.push(`<a class="link-pill primary" ${ext(p.url)}>${ICONS.globe}<span>${esc(p.urlLabel ?? hostOf(p.url))}</span>${ICONS.arrow}</a>`);
   if (p.repo) links.push(`<a class="link-pill" ${ext(p.repo)}>${ICONS.code}<span>Code</span></a>`);
   if (p.releases) links.push(`<a class="link-pill" ${ext(p.releases)}>${ICONS.download}<span>Releases</span></a>`);
-  const status = p.tags.includes('beta') ? 'Beta' : p.tags.includes('live') ? 'Live' : p.tags.includes('android') ? 'Android' : 'Code';
+  const status = p.tags.includes('beta')
+    ? 'Beta'
+    : p.tags.includes('live')
+      ? 'Live'
+      : p.tags.includes('android')
+        ? 'Android'
+        : p.repo
+          ? 'Code'
+          : 'Private';
   const statusCls = p.tags.includes('live') ? 'live' : 'idle';
   return `<article class="card project${p.featured ? ' featured' : ''}" id="project-${esc(p.id)}" data-tags="${esc(p.tags.join(' '))}">
     <div class="project-top">
@@ -259,7 +267,7 @@ function projectCard(p: Project & { bullets: string[] }): string {
       .filter((t) => t !== 'live' && t !== 'beta')
       .map((t) => `<span class="tag tag-${t}">${esc(TAG_LABELS[t])}</span>`)
       .join('')}</div>
-    <div class="project-links">${links.join('')}</div>
+    ${links.length ? `<div class="project-links">${links.join('')}</div>` : ''}
   </article>`;
 }
 

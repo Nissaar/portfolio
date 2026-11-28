@@ -39,6 +39,8 @@ export interface Project {
   name: string;
   /** Use the bullets of the resume.json project with this name. */
   resumeName?: string;
+  /** Show only the name and blurb: no resume bullets. */
+  hideDetails?: boolean;
   kind: string;
   blurb: string;
   url?: string;
@@ -92,14 +94,13 @@ export const PROJECTS: Project[] = [
   {
     id: 'jewelms',
     name: 'JewelMS',
+    // Matched to the resume.json entry so it is not added twice, but shown without details or links.
     resumeName: 'JewelMS',
-    kind: 'Jewellery shop management',
-    blurb:
-      'Stock, point of sale, receipts, orders, customers, reports and audit logs with role-based permissions, plus ID-card OCR and barcode scanning in an installable PWA.',
-    url: 'https://demo3.mgopee.page',
-    urlLabel: 'Live demo',
-    tags: ['live', 'web', 'private'],
-    stack: ['React 19', 'TypeScript', 'Express', 'PostgreSQL', 'Drizzle', 'Playwright'],
+    hideDetails: true,
+    kind: 'Shop management',
+    blurb: 'A management web app for a jewellery business. Private project.',
+    tags: ['web', 'private'],
+    stack: [],
   },
   {
     id: 'zakaat',
@@ -135,16 +136,6 @@ export const PROJECTS: Project[] = [
     releases: 'https://github.com/Nissaar/google-photos-cleaner/releases/latest',
     tags: ['android', 'oss'],
     stack: ['Kotlin', 'Android', 'SQLCipher', 'Android Keystore', 'Biometrics'],
-  },
-  {
-    id: 'salat-times',
-    name: 'Salat Times Mauritius',
-    kind: 'Prayer times web app',
-    blurb:
-      'Prayer times for 200+ towns and villages in Mauritius and Rodrigues, with altitude adjustments, Hanafi and Shafi’i methods, GPS lookup and an admin approval workflow.',
-    repo: 'https://github.com/Nissaar/salat-times-mauritius',
-    tags: ['web', 'oss'],
-    stack: ['Node.js', 'Express', 'MariaDB', 'Docker', 'Nginx'],
   },
 ];
 
