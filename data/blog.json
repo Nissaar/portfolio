@@ -2,6 +2,28 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "When Your Commit Messages Are the Only Documentation You Wrote",
+      "url": "https://blog.mgopee.page/commit-hygiene-as-documentation/",
+      "date": "2026-12-01T12:00:00.000Z",
+      "summary": "This app has no top-level README. Everything about why a decision was made — the fault it fixed, the alternative it rejected, the number that motivated it — lives in git log, or it doesn't exist anywhere.",
+      "tags": [
+        "git",
+        "documentation",
+        "engineering-practice"
+      ]
+    },
+    {
+      "title": "Your Vulnerability History Is a ReplicaSet Side Effect",
+      "url": "https://blog.mgopee.page/vuln-history-is-replicaset-side-effect/",
+      "date": "2026-12-01T08:00:00.000Z",
+      "summary": "Trivy-operator's VulnerabilityReports are owned by the ReplicaSet they describe and named deterministically. Delete the Deployment and the history goes with it; rescan and the old numbers are overwritten. What you…",
+      "tags": [
+        "trivy-operator",
+        "vulnerability-management",
+        "kubernetes"
+      ]
+    },
+    {
       "title": "Why OCR and Scraping Jobs Run in Celery, Not the Request Thread",
       "url": "https://blog.mgopee.page/celery-redis-for-background-ocr-jobs/",
       "date": "2026-11-30T12:00:00.000Z",
@@ -43,28 +65,6 @@
         "docker",
         "postgresql",
         "networking"
-      ]
-    },
-    {
-      "title": "Debugging a Cryptic Third-Party Embed Error",
-      "url": "https://blog.mgopee.page/debugging-a-cryptic-youtube-embed-error/",
-      "date": "2026-11-28T12:00:00.000Z",
-      "summary": "Every recorded qasida's YouTube embed failed with error 153. Two rounds of fixes at the player level didn't touch it, because the actual cause was a Django security default silently starving the Referer header.",
-      "tags": [
-        "django",
-        "debugging",
-        "security-headers"
-      ]
-    },
-    {
-      "title": "Telling Search Engines What Exists, One Page at a Time",
-      "url": "https://blog.mgopee.page/sitemaps-one-page-at-a-time/",
-      "date": "2026-11-27T12:00:00.000Z",
-      "summary": "core/sitemaps.py is five small Sitemap classes and one hard rule: nothing the review gate would 404 gets advertised, because a crawler sent to collect 404s learns to trust the sitemap less.",
-      "tags": [
-        "django",
-        "seo",
-        "sitemaps"
       ]
     }
   ]
