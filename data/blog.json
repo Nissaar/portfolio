@@ -2,6 +2,28 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "Shipping a Commercial Line-of-Business App as a Solo/Small Team",
+      "url": "https://blog.mgopee.page/shipping-a-commercial-app-solo/",
+      "date": "2026-12-02T12:00:00.000Z",
+      "summary": "The code you write for a paying customer looks the same as the code you write for yourself. Almost nothing else about the job does.",
+      "tags": [
+        "software-engineering",
+        "career",
+        "product-development"
+      ]
+    },
+    {
+      "title": "Your CVE Trend Is 20 Days Long and Nobody Chose That",
+      "url": "https://blog.mgopee.page/cve-trend-twenty-days-long/",
+      "date": "2026-12-02T08:00:00.000Z",
+      "summary": "Exporting trivy-operator's metrics to Prometheus gives you a real trend line — bounded by a storage retention value someone set for a different reason. A 30-day lookback returned 51 samples against a 20d retention…",
+      "tags": [
+        "prometheus",
+        "trivy-operator",
+        "observability"
+      ]
+    },
+    {
       "title": "When Your Commit Messages Are the Only Documentation You Wrote",
       "url": "https://blog.mgopee.page/commit-hygiene-as-documentation/",
       "date": "2026-12-01T12:00:00.000Z",
@@ -43,28 +65,6 @@
         "renovate",
         "gitlab",
         "devsecops"
-      ]
-    },
-    {
-      "title": "AFFiNE said \"Sync storage: 100 GB\" and I wondered whose server I was on",
-      "url": "https://blog.mgopee.page/affine-sync-storage-am-i-self-hosted/",
-      "date": "2026-11-29T16:00:00.000Z",
-      "summary": "A settings panel made me doubt my own self-hosted AFFiNE. What local-first sync actually means, what your domain does and doesn't prove, and the backup I still owe it.",
-      "tags": [
-        "self-hosting",
-        "affine",
-        "backups"
-      ]
-    },
-    {
-      "title": "When Two Docker Compose Stacks Fight Over the Same Network Name",
-      "url": "https://blog.mgopee.page/two-docker-stacks-fighting-over-a-network-name/",
-      "date": "2026-11-29T12:00:00.000Z",
-      "summary": "Roughly half of all requests failed with a Postgres password error that had nothing to do with credentials. A shared external network meant the hostname `db` resolved to two different containers, and the resolver…",
-      "tags": [
-        "docker",
-        "postgresql",
-        "networking"
       ]
     }
   ]
