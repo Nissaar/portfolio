@@ -32,5 +32,7 @@ the blog's RSS (resolver 127.0.0.11, cache in /tmp, 15 min).
 Deploy is automatic: workflow "Refresh data" (every 30 min) commits changed resume/blog data and
 starts "Build & publish image" (verify job first); `/etc/cron.d/portfolio-auto-update` on the server runs `scripts/auto-update.sh`
 every 10 min (ff the clone, pull, recreate only on change, health check, rollback to `:previous`).
+Pull requests labelled `preview` also get an arm64 image `ghcr.io/nissaar/portfolio:pr-<number>` (workflow
+"Preview image", same-repo PRs only, committed data, production tags untouched) for an external preview environment.
 By hand: `scripts/deploy.sh` (see README). Monitoring (Uptime Kuma monitor, Alloy probe, Dashy
 tile) lives in the self-hosted repo, not here.
