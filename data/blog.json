@@ -2,6 +2,28 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "Provisioning NocoBase from Python: 117 pages I never clicked",
+      "url": "https://blog.mgopee.page/provisioning-nocobase-from-python/",
+      "date": "2026-12-06T16:00:00.000Z",
+      "summary": "Stdlib-only Python scripts that create NocoBase collections, pages and workflows through the REST API, and the two ownership bugs that taught me to tag everything they touch.",
+      "tags": [
+        "self-hosting",
+        "nocobase",
+        "python"
+      ]
+    },
+    {
+      "title": "What Building Line-of-Business Software Taught Me That Side Projects Didn't",
+      "url": "https://blog.mgopee.page/lessons-from-building-line-of-business-software/",
+      "date": "2026-12-06T12:00:00.000Z",
+      "summary": "A closer look at the parts of shipping commercial software that no amount of side-project experience prepares you for.",
+      "tags": [
+        "software-engineering",
+        "reflection",
+        "career"
+      ]
+    },
+    {
       "title": "Multi-Stage Docker Builds for a Node App With a Headless Browser Dependency",
       "url": "https://blog.mgopee.page/docker-multi-stage-builds-for-a-node-app/",
       "date": "2026-12-05T12:00:00.000Z",
@@ -43,28 +65,6 @@
         "observability",
         "trivy",
         "measurement"
-      ]
-    },
-    {
-      "title": "Shipping a Commercial Line-of-Business App as a Solo/Small Team",
-      "url": "https://blog.mgopee.page/shipping-a-commercial-app-solo/",
-      "date": "2026-12-02T12:00:00.000Z",
-      "summary": "The code you write for a paying customer looks the same as the code you write for yourself. Almost nothing else about the job does.",
-      "tags": [
-        "software-engineering",
-        "career",
-        "product-development"
-      ]
-    },
-    {
-      "title": "Your CVE Trend Is 20 Days Long and Nobody Chose That",
-      "url": "https://blog.mgopee.page/cve-trend-twenty-days-long/",
-      "date": "2026-12-02T08:00:00.000Z",
-      "summary": "Exporting trivy-operator's metrics to Prometheus gives you a real trend line — bounded by a storage retention value someone set for a different reason. A 30-day lookback returned 51 samples against a 20d retention…",
-      "tags": [
-        "prometheus",
-        "trivy-operator",
-        "observability"
       ]
     }
   ]
