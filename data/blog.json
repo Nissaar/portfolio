@@ -2,6 +2,17 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "Closing the At-Rest Gap: Harbor, 260 MiB, and Zero Licences",
+      "url": "https://blog.mgopee.page/harbor-scan-at-rest-registry-gap/",
+      "date": "2026-12-07T08:00:00.000Z",
+      "summary": "Our two registries scanned nothing. Images were only assessed once already running — far too late. Harbor closed the gap for ~260 MiB across eleven pods, and replaced our bare registry instead of adding to it.",
+      "tags": [
+        "harbor",
+        "containers",
+        "registry"
+      ]
+    },
+    {
       "title": "Provisioning NocoBase from Python: 117 pages I never clicked",
       "url": "https://blog.mgopee.page/provisioning-nocobase-from-python/",
       "date": "2026-12-06T16:00:00.000Z",
@@ -54,17 +65,6 @@
         "typescript",
         "architecture",
         "postgresql"
-      ]
-    },
-    {
-      "title": "The Registry Label Lies: When the Kubelet and the Scanner Disagree",
-      "url": "https://blog.mgopee.page/registry-label-lies/",
-      "date": "2026-12-03T08:00:00.000Z",
-      "summary": "Measured on 2026-09-12: VulnerabilityReports made it look like 8 of 91 images were Harbor-served; 44 of 91 actually were. The dashboard understated Harbor coverage roughly six-fold — reading as though the routing…",
-      "tags": [
-        "observability",
-        "trivy",
-        "measurement"
       ]
     }
   ]
