@@ -2,6 +2,17 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "Replacing a LaTeX Résumé With JSON and Puppeteer",
+      "url": "https://blog.mgopee.page/replacing-latex-with-json-and-puppeteer/",
+      "date": "2026-12-07T12:00:00.000Z",
+      "summary": "Editing a résumé should mean editing data, not fighting a LaTeX class file. Here's what it took to replicate AltaCV's look in HTML and headless Chrome instead.",
+      "tags": [
+        "nodejs",
+        "puppeteer",
+        "automation"
+      ]
+    },
+    {
       "title": "Closing the At-Rest Gap: Harbor, 260 MiB, and Zero Licences",
       "url": "https://blog.mgopee.page/harbor-scan-at-rest-registry-gap/",
       "date": "2026-12-07T08:00:00.000Z",
@@ -54,17 +65,6 @@
         "ci-cd",
         "github-actions",
         "testing"
-      ]
-    },
-    {
-      "title": "Why a Boring, Well-Trodden TypeScript Stack for a Commercial App",
-      "url": "https://blog.mgopee.page/jewelms-tech-stack-choices/",
-      "date": "2026-12-03T12:00:00.000Z",
-      "summary": "Express, React, Drizzle, and Postgres are not exciting choices. For a commercial line-of-business app, that is exactly the point.",
-      "tags": [
-        "typescript",
-        "architecture",
-        "postgresql"
       ]
     }
   ]
