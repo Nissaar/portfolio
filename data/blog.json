@@ -2,6 +2,17 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "What Continuous Scanning Costs Per Image",
+      "url": "https://blog.mgopee.page/what-continuous-costs-per-image/",
+      "date": "2026-12-08T08:00:00.000Z",
+      "summary": "One Trivy Operator scan job, watched end to end for a single new image: pod start, the CPU/memory peak while it runs, and the 138-second gap between job creation and a queryable VulnerabilityReport.",
+      "tags": [
+        "trivy",
+        "trivy-operator",
+        "container-scanning"
+      ]
+    },
+    {
       "title": "Replacing a LaTeX Résumé With JSON and Puppeteer",
       "url": "https://blog.mgopee.page/replacing-latex-with-json-and-puppeteer/",
       "date": "2026-12-07T12:00:00.000Z",
@@ -54,17 +65,6 @@
         "docker",
         "nodejs",
         "devops"
-      ]
-    },
-    {
-      "title": "Two CI Pipelines a Commercial App Needs That a Side Project Can Skip",
-      "url": "https://blog.mgopee.page/e2e-and-security-ci-for-a-commercial-app/",
-      "date": "2026-12-04T12:00:00.000Z",
-      "summary": "A hobby project can run on vibes and a linter. A commercial app needs a browser driving the UI and a workflow whose only job is asking 'is this secure?'",
-      "tags": [
-        "ci-cd",
-        "github-actions",
-        "testing"
       ]
     }
   ]
