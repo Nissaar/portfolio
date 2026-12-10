@@ -2,6 +2,17 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "The Wasted Candidate: Patching an Image Nobody Runs",
+      "url": "https://blog.mgopee.page/wasted-candidates/",
+      "date": "2026-12-10T08:00:00.000Z",
+      "summary": "library/nginx:1.27 was patched 208 → 0 by the nightly job — and nothing in the cluster runs it. Discovery enumerates what Harbor holds, not what the cluster runs, so stale cache entries consume patch cycles.",
+      "tags": [
+        "supply-chain",
+        "copacetic",
+        "hygiene"
+      ]
+    },
+    {
       "title": "The WSL/Linux Puppeteer Gotcha: Missing Shared Libraries for Headless Chrome",
       "url": "https://blog.mgopee.page/the-wsl-puppeteer-missing-libraries-gotcha/",
       "date": "2026-12-09T12:00:00.000Z",
@@ -54,17 +65,6 @@
         "nodejs",
         "puppeteer",
         "automation"
-      ]
-    },
-    {
-      "title": "Closing the At-Rest Gap: Harbor, 260 MiB, and Zero Licences",
-      "url": "https://blog.mgopee.page/harbor-scan-at-rest-registry-gap/",
-      "date": "2026-12-07T08:00:00.000Z",
-      "summary": "Our two registries scanned nothing. Images were only assessed once already running — far too late. Harbor closed the gap for ~260 MiB across eleven pods, and replaced our bare registry instead of adding to it.",
-      "tags": [
-        "harbor",
-        "containers",
-        "registry"
       ]
     }
   ]
