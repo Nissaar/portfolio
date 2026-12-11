@@ -120,6 +120,8 @@ export const PROJECTS: Project[] = [
     kind: 'Nextcloud photo cleaner',
     blurb:
       'Go through a Nextcloud photo library one photo at a time, month by month: keep or delete with a swipe. Nothing leaves your server: no account, no analytics.',
+    url: 'https://photosweep.mgopee.me',
+    urlLabel: 'Project site',
     repo: 'https://github.com/Nissaar/photo-sweep',
     releases: 'https://github.com/Nissaar/photo-sweep/releases/latest',
     tags: ['android', 'oss'],
@@ -132,6 +134,8 @@ export const PROJECTS: Project[] = [
     kind: 'Android app',
     blurb:
       'Swipe through a Google Photos library month by month. Works around the 2025 Photos API removal from inside an embedded WebView, so no Google credential is ever stored.',
+    url: 'https://photocleaner.mgopee.me',
+    urlLabel: 'Project site',
     repo: 'https://github.com/Nissaar/google-photos-cleaner',
     releases: 'https://github.com/Nissaar/google-photos-cleaner/releases/latest',
     tags: ['android', 'oss'],
