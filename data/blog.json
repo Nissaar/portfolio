@@ -2,6 +2,17 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "A Prayer-Times App Built for One Country",
+      "url": "https://blog.mgopee.page/a-prayer-times-app-for-mauritius/",
+      "date": "2026-12-10T12:00:00.000Z",
+      "summary": "salat-times-mauritius exists because generic prayer-time libraries treat a country as one point on a map — Mauritius has 200+ villages and 828 meters of altitude between them.",
+      "tags": [
+        "self-hosting",
+        "mauritius",
+        "product"
+      ]
+    },
+    {
       "title": "The Wasted Candidate: Patching an Image Nobody Runs",
       "url": "https://blog.mgopee.page/wasted-candidates/",
       "date": "2026-12-10T08:00:00.000Z",
@@ -54,17 +65,6 @@
         "trivy",
         "trivy-operator",
         "container-scanning"
-      ]
-    },
-    {
-      "title": "Replacing a LaTeX Résumé With JSON and Puppeteer",
-      "url": "https://blog.mgopee.page/replacing-latex-with-json-and-puppeteer/",
-      "date": "2026-12-07T12:00:00.000Z",
-      "summary": "Editing a résumé should mean editing data, not fighting a LaTeX class file. Here's what it took to replicate AltaCV's look in HTML and headless Chrome instead.",
-      "tags": [
-        "nodejs",
-        "puppeteer",
-        "automation"
       ]
     }
   ]
