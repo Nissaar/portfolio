@@ -2,6 +2,28 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "Running Gogs on one small volume, and the app.ini it never read",
+      "url": "https://blog.mgopee.page/gogs-compose-setup-and-config-drift/",
+      "date": "2026-12-13T16:00:00.000Z",
+      "summary": "Why a tiny git server is enough for me, what the compose file looks like, and how the copy on the server quietly drifted from the one in git.",
+      "tags": [
+        "self-hosting",
+        "gogs",
+        "docker"
+      ]
+    },
+    {
+      "title": "Vite + React + TypeScript for a Tool That Does One Thing",
+      "url": "https://blog.mgopee.page/vite-react-typescript-for-a-single-purpose-tool/",
+      "date": "2026-12-13T12:00:00.000Z",
+      "summary": "zakaat--calculator is a single-screen form. It still gets Vite, React, TypeScript, Tailwind, a PWA manifest, and a multi-stage Dockerfile — because the toolchain is cheap and the alternative is a maintenance trap.",
+      "tags": [
+        "self-hosting",
+        "product",
+        "docker"
+      ]
+    },
+    {
       "title": "Building a Zakat Calculator: When the Domain Logic Is the Hard Part",
       "url": "https://blog.mgopee.page/building-a-zakat-calculator/",
       "date": "2026-12-12T12:00:00.000Z",
@@ -43,28 +65,6 @@
         "supply-chain",
         "copacetic",
         "hygiene"
-      ]
-    },
-    {
-      "title": "The WSL/Linux Puppeteer Gotcha: Missing Shared Libraries for Headless Chrome",
-      "url": "https://blog.mgopee.page/the-wsl-puppeteer-missing-libraries-gotcha/",
-      "date": "2026-12-09T12:00:00.000Z",
-      "summary": "The build worked in GitHub Actions and failed the moment I ran it on my own WSL machine — a one-line error about libnss3.so with a one-time fix.",
-      "tags": [
-        "puppeteer",
-        "wsl",
-        "linux"
-      ]
-    },
-    {
-      "title": "Prove the Air Gap, Do Not Assert It",
-      "url": "https://blog.mgopee.page/prove-the-air-gap/",
-      "date": "2026-12-09T08:00:00.000Z",
-      "summary": "A --offline-scan flag is a claim, not a proof. The real test ran Trivy inside a network namespace with no route out, then captured a failed DNS lookup and a failed TCP connect before trusting the result.",
-      "tags": [
-        "trivy",
-        "air-gap",
-        "container-scanning"
       ]
     }
   ]
