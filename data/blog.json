@@ -2,6 +2,28 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "A Small Dockerized Tool for Dumping and Downloading Certification Exam Dumps",
+      "url": "https://blog.mgopee.page/a-small-tool-to-dump-and-download-certificates/",
+      "date": "2026-12-14T12:00:00.000Z",
+      "summary": "cert-dump-dl scrapes ExamTopics once per exam, caches the JSON, and regenerates HTML, Markdown, or PDF study material from it on demand — a tiny utility that still gets its own Dockerfile.",
+      "tags": [
+        "docker",
+        "product",
+        "tooling"
+      ]
+    },
+    {
+      "title": "The Word 'Private' in Your Registry Hostname Is Not Access Control",
+      "url": "https://blog.mgopee.page/harbor-access-control-robot-accounts/",
+      "date": "2026-12-14T08:00:00.000Z",
+      "summary": "harbor.private.example.com resolves publicly. The .private is a naming convention. Here is the actual control stack — Envoy SecurityPolicy, IP allowlists, robot accounts — and the two addresses that must never fall…",
+      "tags": [
+        "harbor",
+        "envoy",
+        "security"
+      ]
+    },
+    {
       "title": "Running Gogs on one small volume, and the app.ini it never read",
       "url": "https://blog.mgopee.page/gogs-compose-setup-and-config-drift/",
       "date": "2026-12-13T16:00:00.000Z",
@@ -43,28 +65,6 @@
         "self-hosting",
         "mauritius",
         "product"
-      ]
-    },
-    {
-      "title": "A Prayer-Times App Built for One Country",
-      "url": "https://blog.mgopee.page/a-prayer-times-app-for-mauritius/",
-      "date": "2026-12-10T12:00:00.000Z",
-      "summary": "salat-times-mauritius exists because generic prayer-time libraries treat a country as one point on a map — Mauritius has 200+ villages and 828 meters of altitude between them.",
-      "tags": [
-        "self-hosting",
-        "mauritius",
-        "product"
-      ]
-    },
-    {
-      "title": "The Wasted Candidate: Patching an Image Nobody Runs",
-      "url": "https://blog.mgopee.page/wasted-candidates/",
-      "date": "2026-12-10T08:00:00.000Z",
-      "summary": "library/nginx:1.27 was patched 208 → 0 by the nightly job — and nothing in the cluster runs it. Discovery enumerates what Harbor holds, not what the cluster runs, so stale cache entries consume patch cycles.",
-      "tags": [
-        "supply-chain",
-        "copacetic",
-        "hygiene"
       ]
     }
   ]
