@@ -2,6 +2,16 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "Why I Keep a Repo of Commands I'd Otherwise Forget",
+      "url": "https://blog.mgopee.page/why-i-keep-a-commands-repo/",
+      "date": "2026-12-16T12:00:00.000Z",
+      "summary": "Useful-Commands isn't documentation for anyone else — it's a personal habit of writing down not just the command, but which parts of it to change, so I don't re-derive the same query six months later.",
+      "tags": [
+        "tooling",
+        "self-hosting"
+      ]
+    },
+    {
       "title": "The Undeclared Couplings Table",
       "url": "https://blog.mgopee.page/undeclared-couplings-table/",
       "date": "2026-12-16T08:00:00.000Z",
@@ -54,17 +64,6 @@
         "harbor",
         "envoy",
         "security"
-      ]
-    },
-    {
-      "title": "Running Gogs on one small volume, and the app.ini it never read",
-      "url": "https://blog.mgopee.page/gogs-compose-setup-and-config-drift/",
-      "date": "2026-12-13T16:00:00.000Z",
-      "summary": "Why a tiny git server is enough for me, what the compose file looks like, and how the copy on the server quietly drifted from the one in git.",
-      "tags": [
-        "self-hosting",
-        "gogs",
-        "docker"
       ]
     }
   ]
