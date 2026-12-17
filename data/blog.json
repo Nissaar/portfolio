@@ -2,6 +2,17 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "The Grafana Commands and Queries I Always Have to Look Up Again",
+      "url": "https://blog.mgopee.page/grafana-things-i-always-forget/",
+      "date": "2026-12-17T12:00:00.000Z",
+      "summary": "The Grafana/KQL folder in Useful-Commands is six queries for investigating suspicious Azure App Service traffic, meant to be run in a specific order — and a KQL operator-precedence trap worth never forgetting twice.",
+      "tags": [
+        "tooling",
+        "kusto",
+        "azure"
+      ]
+    },
+    {
       "title": "Promotion by Admission: The Design That Dissolved a Supposedly Hard Blocker",
       "url": "https://blog.mgopee.page/promotion-by-admission/",
       "date": "2026-12-17T08:00:00.000Z",
@@ -53,17 +64,6 @@
         "trivy",
         "container-scanning",
         "architecture"
-      ]
-    },
-    {
-      "title": "A Small Dockerized Tool for Dumping and Downloading Certification Exam Dumps",
-      "url": "https://blog.mgopee.page/a-small-tool-to-dump-and-download-certificates/",
-      "date": "2026-12-14T12:00:00.000Z",
-      "summary": "cert-dump-dl scrapes ExamTopics once per exam, caches the JSON, and regenerates HTML, Markdown, or PDF study material from it on demand — a tiny utility that still gets its own Dockerfile.",
-      "tags": [
-        "docker",
-        "product",
-        "tooling"
       ]
     }
   ]
