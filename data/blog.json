@@ -2,6 +2,17 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "Six free tiers, one review page, and what I turned down",
+      "url": "https://blog.mgopee.page/six-free-tiers-one-review-page-and-what-i-turned-down/",
+      "date": "2026-12-17T16:00:00.000Z",
+      "summary": "How I decided what to build on Oracle, Google, Cloudflare and a few smaller free tiers: a review page with go, no, challenge and later buttons, the facts I had to check, and the first thing I got wrong.",
+      "tags": [
+        "self-hosting",
+        "free-tier",
+        "planning"
+      ]
+    },
+    {
       "title": "The Grafana Commands and Queries I Always Have to Look Up Again",
       "url": "https://blog.mgopee.page/grafana-things-i-always-forget/",
       "date": "2026-12-17T12:00:00.000Z",
@@ -53,17 +64,6 @@
         "self-hosting",
         "docker",
         "traefik"
-      ]
-    },
-    {
-      "title": "Thin Clients and Fat Databases",
-      "url": "https://blog.mgopee.page/thin-clients-fat-databases/",
-      "date": "2026-12-15T08:00:00.000Z",
-      "summary": "Trivy's vulnerability database is 103.86 MiB compressed and 1.2 GB on disk. Grype's is 3.7 GB and takes 466 seconds to update cold. Neither number matters to a client pointed at a central server.",
-      "tags": [
-        "trivy",
-        "container-scanning",
-        "architecture"
       ]
     }
   ]
