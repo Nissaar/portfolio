@@ -2,6 +2,17 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "Promotion by Admission: The Design That Dissolved a Supposedly Hard Blocker",
+      "url": "https://blog.mgopee.page/promotion-by-admission/",
+      "date": "2026-12-17T08:00:00.000Z",
+      "summary": "Automating promotion of Copacetic-patched images was parked on 'Flux reconciles the promotion straight back to the chart's value.' True of every Git-based option — and simply not true of a promotion applied at admission.",
+      "tags": [
+        "gitops",
+        "kyverno",
+        "copacetic"
+      ]
+    },
+    {
       "title": "Why I Keep a Repo of Commands I'd Otherwise Forget",
       "url": "https://blog.mgopee.page/why-i-keep-a-commands-repo/",
       "date": "2026-12-16T12:00:00.000Z",
@@ -53,17 +64,6 @@
         "docker",
         "product",
         "tooling"
-      ]
-    },
-    {
-      "title": "The Word 'Private' in Your Registry Hostname Is Not Access Control",
-      "url": "https://blog.mgopee.page/harbor-access-control-robot-accounts/",
-      "date": "2026-12-14T08:00:00.000Z",
-      "summary": "harbor.private.example.com resolves publicly. The .private is a naming convention. Here is the actual control stack — Envoy SecurityPolicy, IP allowlists, robot accounts — and the two addresses that must never fall…",
-      "tags": [
-        "harbor",
-        "envoy",
-        "security"
       ]
     }
   ]
