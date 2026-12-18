@@ -2,6 +2,15 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "The Pattern I Keep Repeating: Docker Compose Plus Traefik",
+      "url": "https://blog.mgopee.page/the-pattern-i-keep-repeating-docker-compose-traefik/",
+      "date": "2026-12-18T12:00:00.000Z",
+      "summary": "salat-times-mauritius, zakaat-calculator, fishing-tracker-pro, and gitlab-docker are unrelated projects that all landed on the exact same deployment shape — and that convergence is the feature, not a lack of imagination.",
+      "tags": [
+        "Self-Hosting & Ops"
+      ]
+    },
+    {
       "title": "Six free tiers, one review page, and what I turned down",
       "url": "https://blog.mgopee.page/six-free-tiers-one-review-page-and-what-i-turned-down/",
       "date": "2026-12-17T16:00:00.000Z",
@@ -46,15 +55,6 @@
       "tags": [
         "Kubernetes & GitOps",
         "Architecture & Lessons"
-      ]
-    },
-    {
-      "title": "Self-Hosting GitLab With a Single docker-compose.yml",
-      "url": "https://blog.mgopee.page/self-hosting-your-own-gitlab/",
-      "date": "2026-12-15T12:00:00.000Z",
-      "summary": "gitlab-docker runs a full GitLab instance from one docker-compose.yml behind Traefik on an Oracle Cloud ARM box — and the honest trade-off is that you now own the uptime GitLab.com used to own for free.",
-      "tags": [
-        "Self-Hosting & Ops"
       ]
     }
   ]
