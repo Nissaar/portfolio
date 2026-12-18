@@ -7,9 +7,7 @@
       "date": "2026-12-17T16:00:00.000Z",
       "summary": "How I decided what to build on Oracle, Google, Cloudflare and a few smaller free tiers: a review page with go, no, challenge and later buttons, the facts I had to check, and the first thing I got wrong.",
       "tags": [
-        "self-hosting",
-        "free-tier",
-        "planning"
+        "Self-Hosting & Ops"
       ]
     },
     {
@@ -18,9 +16,7 @@
       "date": "2026-12-17T12:00:00.000Z",
       "summary": "The Grafana/KQL folder in Useful-Commands is six queries for investigating suspicious Azure App Service traffic, meant to be run in a specific order — and a KQL operator-precedence trap worth never forgetting twice.",
       "tags": [
-        "tooling",
-        "kusto",
-        "azure"
+        "Software & Tooling"
       ]
     },
     {
@@ -29,9 +25,7 @@
       "date": "2026-12-17T08:00:00.000Z",
       "summary": "Automating promotion of Copacetic-patched images was parked on 'Flux reconciles the promotion straight back to the chart's value.' True of every Git-based option — and simply not true of a promotion applied at admission.",
       "tags": [
-        "gitops",
-        "kyverno",
-        "copacetic"
+        "Kubernetes & GitOps"
       ]
     },
     {
@@ -40,8 +34,8 @@
       "date": "2026-12-16T12:00:00.000Z",
       "summary": "Useful-Commands isn't documentation for anyone else — it's a personal habit of writing down not just the command, but which parts of it to change, so I don't re-derive the same query six months later.",
       "tags": [
-        "tooling",
-        "self-hosting"
+        "Software & Tooling",
+        "Self-Hosting & Ops"
       ]
     },
     {
@@ -50,9 +44,8 @@
       "date": "2026-12-16T08:00:00.000Z",
       "summary": "Nine real dependencies in this cluster are not encoded as dependsOn. They hold because Flux retries — and they are what you actually end up debugging, sometimes with no error message at all.",
       "tags": [
-        "gitops",
-        "flux",
-        "architecture"
+        "Kubernetes & GitOps",
+        "Architecture & Lessons"
       ]
     },
     {
@@ -61,9 +54,7 @@
       "date": "2026-12-15T12:00:00.000Z",
       "summary": "gitlab-docker runs a full GitLab instance from one docker-compose.yml behind Traefik on an Oracle Cloud ARM box — and the honest trade-off is that you now own the uptime GitLab.com used to own for free.",
       "tags": [
-        "self-hosting",
-        "docker",
-        "traefik"
+        "Self-Hosting & Ops"
       ]
     }
   ]
