@@ -2,6 +2,15 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "My homelab inventory caught two lies on day one, then became my to-do list",
+      "url": "https://blog.mgopee.page/homelab-inventory-from-compose-files/",
+      "date": "2026-12-20T16:00:00.000Z",
+      "summary": "Services, network map and Docker images in NocoBase, seeded from Dashy and the compose repo, checked every ten minutes, plus server chores and PRs kept as rows that nag.",
+      "tags": [
+        "Self-Hosting & Ops"
+      ]
+    },
+    {
       "title": "What a Year of Side Projects Actually Taught Me",
       "url": "https://blog.mgopee.page/what-a-year-of-side-projects-taught-me/",
       "date": "2026-12-20T12:00:00.000Z",
@@ -45,15 +54,6 @@
       "summary": "The Grafana/KQL folder in Useful-Commands is six queries for investigating suspicious Azure App Service traffic, meant to be run in a specific order — and a KQL operator-precedence trap worth never forgetting twice.",
       "tags": [
         "Software & Tooling"
-      ]
-    },
-    {
-      "title": "Promotion by Admission: The Design That Dissolved a Supposedly Hard Blocker",
-      "url": "https://blog.mgopee.page/promotion-by-admission/",
-      "date": "2026-12-17T08:00:00.000Z",
-      "summary": "Automating promotion of Copacetic-patched images was parked on 'Flux reconciles the promotion straight back to the chart's value.' True of every Git-based option — and simply not true of a promotion applied at admission.",
-      "tags": [
-        "Kubernetes & GitOps"
       ]
     }
   ]
