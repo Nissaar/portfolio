@@ -2,6 +2,16 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "Choosing Boring Technology on Purpose",
+      "url": "https://blog.mgopee.page/choosing-boring-technology-on-purpose/",
+      "date": "2026-12-21T12:00:00.000Z",
+      "summary": "Postgres, Express, Docker Compose, and Traefik show up in nearly every project on this VPS. That repetition is a decision, not a lack of imagination.",
+      "tags": [
+        "Architecture & Lessons",
+        "Self-Hosting & Ops"
+      ]
+    },
+    {
       "title": "Gates That Survive Contact With Developers: the Non-Blocking-First Rollout",
       "url": "https://blog.mgopee.page/ci-gates-non-blocking-first-rollout/",
       "date": "2026-12-21T08:00:00.000Z",
@@ -43,15 +53,6 @@
       "url": "https://blog.mgopee.page/the-pattern-i-keep-repeating-docker-compose-traefik/",
       "date": "2026-12-18T12:00:00.000Z",
       "summary": "salat-times-mauritius, zakaat-calculator, fishing-tracker-pro, and gitlab-docker are unrelated projects that all landed on the exact same deployment shape — and that convergence is the feature, not a lack of imagination.",
-      "tags": [
-        "Self-Hosting & Ops"
-      ]
-    },
-    {
-      "title": "Six free tiers, one review page, and what I turned down",
-      "url": "https://blog.mgopee.page/six-free-tiers-one-review-page-and-what-i-turned-down/",
-      "date": "2026-12-17T16:00:00.000Z",
-      "summary": "How I decided what to build on Oracle, Google, Cloudflare and a few smaller free tiers: a review page with go, no, challenge and later buttons, the facts I had to check, and the first thing I got wrong.",
       "tags": [
         "Self-Hosting & Ops"
       ]
