@@ -2,6 +2,15 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "Gates That Survive Contact With Developers: the Non-Blocking-First Rollout",
+      "url": "https://blog.mgopee.page/ci-gates-non-blocking-first-rollout/",
+      "date": "2026-12-21T08:00:00.000Z",
+      "summary": "Start a vulnerability gate with allow_failure: true. Publish the report, block nothing, then fail on fixable CRITICAL only. The one flag you must never drop: --ignore-unfixed.",
+      "tags": [
+        "Software & Tooling"
+      ]
+    },
+    {
       "title": "My homelab inventory caught two lies on day one, then became my to-do list",
       "url": "https://blog.mgopee.page/homelab-inventory-from-compose-files/",
       "date": "2026-12-20T16:00:00.000Z",
@@ -45,15 +54,6 @@
       "summary": "How I decided what to build on Oracle, Google, Cloudflare and a few smaller free tiers: a review page with go, no, challenge and later buttons, the facts I had to check, and the first thing I got wrong.",
       "tags": [
         "Self-Hosting & Ops"
-      ]
-    },
-    {
-      "title": "The Grafana Commands and Queries I Always Have to Look Up Again",
-      "url": "https://blog.mgopee.page/grafana-things-i-always-forget/",
-      "date": "2026-12-17T12:00:00.000Z",
-      "summary": "The Grafana/KQL folder in Useful-Commands is six queries for investigating suspicious Azure App Service traffic, meant to be run in a specific order — and a KQL operator-precedence trap worth never forgetting twice.",
-      "tags": [
-        "Software & Tooling"
       ]
     }
   ]
