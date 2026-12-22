@@ -2,6 +2,25 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "When to Write Your Own vs. Reach for a Library",
+      "url": "https://blog.mgopee.page/when-to-write-your-own-vs-use-a-library/",
+      "date": "2026-12-22T12:00:00.000Z",
+      "summary": "Google Photos Cleaner had to reverse-engineer a private API because no library or official endpoint existed. Everything else on this portfolio reached for one instead. The line between the two cases is narrower than…",
+      "tags": [
+        "Architecture & Lessons"
+      ]
+    },
+    {
+      "title": "One Patch to Rule Them All",
+      "url": "https://blog.mgopee.page/one-patch-to-rule-them-all/",
+      "date": "2026-12-22T08:00:00.000Z",
+      "summary": "Every base.yaml in this repo is three lines long, because one strategic-merge patch in the cluster kustomization sets interval, wait, timeout, retryInterval, prune, force and sourceRef for every Kustomization at once.",
+      "tags": [
+        "Kubernetes & GitOps",
+        "Architecture & Lessons"
+      ]
+    },
+    {
       "title": "Choosing Boring Technology on Purpose",
       "url": "https://blog.mgopee.page/choosing-boring-technology-on-purpose/",
       "date": "2026-12-21T12:00:00.000Z",
@@ -36,24 +55,6 @@
       "summary": "A handful of shipped apps behind one VPS: what changed between the first project and the latest, and what turned out harder than the code.",
       "tags": [
         "Architecture & Lessons",
-        "Self-Hosting & Ops"
-      ]
-    },
-    {
-      "title": "One VPS, Many Small Apps: The Economics of Self-Hosting Your Own Side Projects",
-      "url": "https://blog.mgopee.page/one-vps-many-small-apps/",
-      "date": "2026-12-19T12:00:00.000Z",
-      "summary": "vmi2633427 runs the prayer-times app, the zakat calculator, the fishing log, and a self-hosted GitLab, all behind one Traefik instance — the marginal cost of app five is a label, not a bill.",
-      "tags": [
-        "Self-Hosting & Ops"
-      ]
-    },
-    {
-      "title": "The Pattern I Keep Repeating: Docker Compose Plus Traefik",
-      "url": "https://blog.mgopee.page/the-pattern-i-keep-repeating-docker-compose-traefik/",
-      "date": "2026-12-18T12:00:00.000Z",
-      "summary": "salat-times-mauritius, zakaat-calculator, fishing-tracker-pro, and gitlab-docker are unrelated projects that all landed on the exact same deployment shape — and that convergence is the feature, not a lack of imagination.",
-      "tags": [
         "Self-Hosting & Ops"
       ]
     }
