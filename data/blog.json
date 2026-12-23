@@ -2,6 +2,15 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "The Real Cost of an App Store Listing",
+      "url": "https://blog.mgopee.page/the-real-cost-of-an-app-store-listing/",
+      "date": "2026-12-23T12:00:00.000Z",
+      "summary": "Photo Sweep's code was ready weeks before its listings were. The Nextcloud app store's signing process and F-Droid's request-for-packaging issue are proof that publishing is its own project.",
+      "tags": [
+        "Software & Tooling"
+      ]
+    },
+    {
       "title": "The Repo That Cannot Rebuild Itself",
       "url": "https://blog.mgopee.page/repo-cannot-rebuild-itself/",
       "date": "2026-12-23T08:00:00.000Z",
@@ -47,15 +56,6 @@
       "summary": "Start a vulnerability gate with allow_failure: true. Publish the report, block nothing, then fail on fixable CRITICAL only. The one flag you must never drop: --ignore-unfixed.",
       "tags": [
         "Software & Tooling"
-      ]
-    },
-    {
-      "title": "My homelab inventory caught two lies on day one, then became my to-do list",
-      "url": "https://blog.mgopee.page/homelab-inventory-from-compose-files/",
-      "date": "2026-12-20T16:00:00.000Z",
-      "summary": "Services, network map and Docker images in NocoBase, seeded from Dashy and the compose repo, checked every ten minutes, plus server chores and PRs kept as rows that nag.",
-      "tags": [
-        "Self-Hosting & Ops"
       ]
     }
   ]
