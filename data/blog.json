@@ -2,6 +2,16 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "The Repo That Cannot Rebuild Itself",
+      "url": "https://blog.mgopee.page/repo-cannot-rebuild-itself/",
+      "date": "2026-12-23T08:00:00.000Z",
+      "summary": "Every Kustomization in this repo assumes a GitRepository named infrastructure already exists in flux-system. Nothing in the repo creates it. Cloning the repo and applying it is not enough to rebuild the cluster.",
+      "tags": [
+        "Kubernetes & GitOps",
+        "Architecture & Lessons"
+      ]
+    },
+    {
       "title": "When to Write Your Own vs. Reach for a Library",
       "url": "https://blog.mgopee.page/when-to-write-your-own-vs-use-a-library/",
       "date": "2026-12-22T12:00:00.000Z",
@@ -45,16 +55,6 @@
       "date": "2026-12-20T16:00:00.000Z",
       "summary": "Services, network map and Docker images in NocoBase, seeded from Dashy and the compose repo, checked every ten minutes, plus server chores and PRs kept as rows that nag.",
       "tags": [
-        "Self-Hosting & Ops"
-      ]
-    },
-    {
-      "title": "What a Year of Side Projects Actually Taught Me",
-      "url": "https://blog.mgopee.page/what-a-year-of-side-projects-taught-me/",
-      "date": "2026-12-20T12:00:00.000Z",
-      "summary": "A handful of shipped apps behind one VPS: what changed between the first project and the latest, and what turned out harder than the code.",
-      "tags": [
-        "Architecture & Lessons",
         "Self-Hosting & Ops"
       ]
     }
