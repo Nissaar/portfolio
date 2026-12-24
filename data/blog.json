@@ -2,6 +2,15 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "OpenTofu, state in Oracle's S3 API, and a GitHub login with no keys",
+      "url": "https://blog.mgopee.page/opentofu-state-in-oracles-s3-api-and-keyless-github-login/",
+      "date": "2026-12-24T16:00:00.000Z",
+      "summary": "The pipeline pattern behind every infrastructure repo here, and its first-day errors: an immutable OIDC subject, a token file with a newline, a missing service policy and a budget that already existed.",
+      "tags": [
+        "Self-Hosting & Ops"
+      ]
+    },
+    {
       "title": "The Real Cost of an App Store Listing",
       "url": "https://blog.mgopee.page/the-real-cost-of-an-app-store-listing/",
       "date": "2026-12-23T12:00:00.000Z",
@@ -47,15 +56,6 @@
       "tags": [
         "Architecture & Lessons",
         "Self-Hosting & Ops"
-      ]
-    },
-    {
-      "title": "Gates That Survive Contact With Developers: the Non-Blocking-First Rollout",
-      "url": "https://blog.mgopee.page/ci-gates-non-blocking-first-rollout/",
-      "date": "2026-12-21T08:00:00.000Z",
-      "summary": "Start a vulnerability gate with allow_failure: true. Publish the report, block nothing, then fail on fixable CRITICAL only. The one flag you must never drop: --ignore-unfixed.",
-      "tags": [
-        "Software & Tooling"
       ]
     }
   ]
