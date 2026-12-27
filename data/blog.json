@@ -2,6 +2,16 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "The boring safety parts of ChatOps: a kill-switch, an audit log and jobs I define myself",
+      "url": "https://blog.mgopee.page/chatops-kill-switch-audit-log-admin-jobs/",
+      "date": "2026-12-27T16:00:00.000Z",
+      "summary": "Why 'lock' needs no code but 'unlock' does, what goes into the ChatOps audit log and what doesn't, how secrets are masked on the way out, the abuse limits, and why chat can name a job but never define one.",
+      "tags": [
+        "Security & DevSecOps",
+        "Self-Hosting & Ops"
+      ]
+    },
+    {
       "title": "OpenTofu, state in Oracle's S3 API, and a GitHub login with no keys",
       "url": "https://blog.mgopee.page/opentofu-state-in-oracles-s3-api-and-keyless-github-login/",
       "date": "2026-12-24T16:00:00.000Z",
@@ -46,16 +56,6 @@
       "tags": [
         "Kubernetes & GitOps",
         "Architecture & Lessons"
-      ]
-    },
-    {
-      "title": "Choosing Boring Technology on Purpose",
-      "url": "https://blog.mgopee.page/choosing-boring-technology-on-purpose/",
-      "date": "2026-12-21T12:00:00.000Z",
-      "summary": "Postgres, Express, Docker Compose, and Traefik show up in nearly every project on this VPS. That repetition is a decision, not a lack of imagination.",
-      "tags": [
-        "Architecture & Lessons",
-        "Self-Hosting & Ops"
       ]
     }
   ]
