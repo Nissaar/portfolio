@@ -2,6 +2,15 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "Never Merge a Batch: The Rule the September Outage Wrote",
+      "url": "https://blog.mgopee.page/never-merge-a-batch/",
+      "date": "2026-12-28T08:00:00.000Z",
+      "summary": "Five Renovate MRs merged at once contained two fleet-rolling bumps. Each was survivable alone; together they produced an ambiguous, cluster-wide outage. The rule is now procedural: operator bumps merge alone, watched.",
+      "tags": [
+        "Kubernetes & GitOps"
+      ]
+    },
+    {
       "title": "The boring safety parts of ChatOps: a kill-switch, an audit log and jobs I define myself",
       "url": "https://blog.mgopee.page/chatops-kill-switch-audit-log-admin-jobs/",
       "date": "2026-12-27T16:00:00.000Z",
@@ -45,16 +54,6 @@
       "date": "2026-12-22T12:00:00.000Z",
       "summary": "Google Photos Cleaner had to reverse-engineer a private API because no library or official endpoint existed. Everything else on this portfolio reached for one instead. The line between the two cases is narrower than…",
       "tags": [
-        "Architecture & Lessons"
-      ]
-    },
-    {
-      "title": "One Patch to Rule Them All",
-      "url": "https://blog.mgopee.page/one-patch-to-rule-them-all/",
-      "date": "2026-12-22T08:00:00.000Z",
-      "summary": "Every base.yaml in this repo is three lines long, because one strategic-merge patch in the cluster kustomization sets interval, wait, timeout, retryInterval, prune, force and sourceRef for every Kustomization at once.",
-      "tags": [
-        "Kubernetes & GitOps",
         "Architecture & Lessons"
       ]
     }
