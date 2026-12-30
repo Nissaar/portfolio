@@ -2,6 +2,15 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "Anatomy of a Trustworthy Nightly Job",
+      "url": "https://blog.mgopee.page/copacetic-cronjob-anatomy/",
+      "date": "2026-12-30T08:00:00.000Z",
+      "summary": "backoffLimit: 0. concurrencyPolicy: Forbid. Ships suspended. Every setting on the Copacetic CronJob exists because its absence caused a failure worth investigating: a tour of a batch job's safety rails.",
+      "tags": [
+        "Kubernetes & GitOps"
+      ]
+    },
+    {
       "title": "Oracle's free tier said no in four different ways",
       "url": "https://blog.mgopee.page/oracle-free-tier-quota-errors-in-the-order-i-met-them/",
       "date": "2026-12-29T16:00:00.000Z",
@@ -45,16 +54,6 @@
       "summary": "Photo Sweep's code was ready weeks before its listings were. The Nextcloud app store's signing process and F-Droid's request-for-packaging issue are proof that publishing is its own project.",
       "tags": [
         "Software & Tooling"
-      ]
-    },
-    {
-      "title": "The Repo That Cannot Rebuild Itself",
-      "url": "https://blog.mgopee.page/repo-cannot-rebuild-itself/",
-      "date": "2026-12-23T08:00:00.000Z",
-      "summary": "Every Kustomization in this repo assumes a GitRepository named infrastructure already exists in flux-system. Nothing in the repo creates it. Cloning the repo and applying it is not enough to rebuild the cluster.",
-      "tags": [
-        "Kubernetes & GitOps",
-        "Architecture & Lessons"
       ]
     }
   ]
