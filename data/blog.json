@@ -2,6 +2,15 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "A Kubernetes API with no public address: Bastion, exec-arg and Tailscale",
+      "url": "https://blog.mgopee.page/reaching-a-private-kubernetes-api-bastion-exec-arg-and-tailscale/",
+      "date": "2026-12-31T16:00:00.000Z",
+      "summary": "The cluster API is private on purpose. Getting Flux onto it from CI needed a Bastion tunnel and two fixes; getting my own kubectl onto it needed Tailscale and a habit of checking the context.",
+      "tags": [
+        "Kubernetes & GitOps"
+      ]
+    },
+    {
       "title": "Anatomy of a Trustworthy Nightly Job",
       "url": "https://blog.mgopee.page/copacetic-cronjob-anatomy/",
       "date": "2026-12-30T08:00:00.000Z",
@@ -45,15 +54,6 @@
       "summary": "The pipeline pattern behind every infrastructure repo here, and its first-day errors: an immutable OIDC subject, a token file with a newline, a missing service policy and a budget that already existed.",
       "tags": [
         "Self-Hosting & Ops"
-      ]
-    },
-    {
-      "title": "The Real Cost of an App Store Listing",
-      "url": "https://blog.mgopee.page/the-real-cost-of-an-app-store-listing/",
-      "date": "2026-12-23T12:00:00.000Z",
-      "summary": "Photo Sweep's code was ready weeks before its listings were. The Nextcloud app store's signing process and F-Droid's request-for-packaging issue are proof that publishing is its own project.",
-      "tags": [
-        "Software & Tooling"
       ]
     }
   ]
