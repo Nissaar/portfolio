@@ -2,6 +2,15 @@
   "source": "https://blog.mgopee.page/rss/",
   "posts": [
     {
+      "title": "The Alert That Fires Before the Failure",
+      "url": "https://blog.mgopee.page/unpatchable-grew-alert/",
+      "date": "2027-01-01T08:00:00.000Z",
+      "summary": "UnpatchableImageCountGrew fires when another hardened or distroless image enters the cluster. You get a deploy-time signal instead of a failed nightly patch run weeks later.",
+      "tags": [
+        "Security & DevSecOps"
+      ]
+    },
+    {
       "title": "A Kubernetes API with no public address: Bastion, exec-arg and Tailscale",
       "url": "https://blog.mgopee.page/reaching-a-private-kubernetes-api-bastion-exec-arg-and-tailscale/",
       "date": "2026-12-31T16:00:00.000Z",
@@ -44,15 +53,6 @@
       "summary": "Why 'lock' needs no code but 'unlock' does, what goes into the ChatOps audit log and what doesn't, how secrets are masked on the way out, the abuse limits, and why chat can name a job but never define one.",
       "tags": [
         "Security & DevSecOps",
-        "Self-Hosting & Ops"
-      ]
-    },
-    {
-      "title": "OpenTofu, state in Oracle's S3 API, and a GitHub login with no keys",
-      "url": "https://blog.mgopee.page/opentofu-state-in-oracles-s3-api-and-keyless-github-login/",
-      "date": "2026-12-24T16:00:00.000Z",
-      "summary": "The pipeline pattern behind every infrastructure repo here, and its first-day errors: an immutable OIDC subject, a token file with a newline, a missing service policy and a budget that already existed.",
-      "tags": [
         "Self-Hosting & Ops"
       ]
     }
