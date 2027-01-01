@@ -1,0 +1,18 @@
+# Muhammad Nissaar Mushir Gopee
+
+> Cloud & DevOps Engineer | SRE based in Mauritius. Specializes in Kubernetes, Terraform / OpenTofu, CI/CD, Azure, AWS, GCP, Linux, and self-hosted infrastructure.
+
+Personal engineering portfolio of Muhammad Nissaar Mushir Gopee featuring professional experience, cloud certifications, open-source repositories, homelab architecture, live web projects, and technical blog posts.
+
+## Core Expertise
+
+- Cloud & Infrastructure: Azure, AWS, GCP, Kubernetes, Docker, Terraform / OpenTofu, Ansible, Cloudflare, Linux
+- DevOps & Observability: GitHub Actions, Azure DevOps, Grafana, Dynatrace, Python, Bash
+
+## Public Links
+
+- [Portfolio](https://www.mgopee.me/): Full interactive portfolio, projects, experience, certifications, and homelab overview.
+- [Technical Blog](https://blog.mgopee.page/): Engineering write-ups on self-hosting, Kubernetes, DevOps, and cloud infrastructure.
+- [GitHub](https://github.com/Nissaar): Open-source projects and infrastructure-as-code repositories.
+- [LinkedIn](https://linkedin.com/in/muhammad-nissaar-mushir-gopee): Professional profile.
+- [Credly](https://www.credly.com/users/muhammad-nissaar-mushir-gopee.cb59e2f6): Verified cloud and DevOps certifications.

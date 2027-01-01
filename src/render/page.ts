@@ -574,7 +574,9 @@ export function jsonForHtml(value: unknown): string {
 export function renderPage({ resume, posts, build }: RenderInput): RenderedPage {
   const now = build.date;
   const title = `${resume.name} · ${resume.tagline}`;
-  const description = `${resume.tagline} in Mauritius. ${resume.summary}`.slice(0, 300);
+  const rawDesc = `${resume.tagline} in Mauritius. ${resume.summary}`;
+  const description =
+    rawDesc.length <= 160 ? rawDesc : `${rawDesc.slice(0, 159).replace(/\s+\S*$/, '').replace(/[.,;:\s]+$/, '')}.`;
   const sameAs = [resume.contact.linkedin?.url, resume.contact.github?.url, resume.contact.credly?.url, SITE.links.blog].filter(Boolean);
   const person = {
     '@context': 'https://schema.org',
